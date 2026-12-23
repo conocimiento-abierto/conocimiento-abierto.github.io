@@ -30,5 +30,6 @@ cargados con `<script>` y no con `fetch`.
 - La recomendación de licencias debe coincidir con la de la guía
   https://vibe-coding-educativo.github.io/vibe-responsable/ (ADR 2).
 - Probar en Chromium, Firefox y WebKit, en escritorio y móvil, en claro y oscuro.
+- `google0f64171555c8a8ac.html` verifica la web en Google Search Console: si se borra, se pierde el acceso a sus datos.
 - Las decisiones que condicionen el trabajo futuro se anotan en `docs/adr`
   (`nuevo-adr "Título"`).
